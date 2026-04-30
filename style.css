@@ -1,0 +1,28 @@
+.mainHeader {
+    text-align: center;
+}
+
+.calculator {
+    display: flex;
+    flex-direction: column;
+    background-color: gray;
+    border: 3px solid black;
+    width: 250px;
+    margin: auto;
+}
+
+.btnContainer {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.btn, .numBtn {
+    flex-basis: 25%;
+    height: 50px;
+}
+
+.result {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 10px;
+}
