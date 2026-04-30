@@ -1,0 +1,1 @@
+This project helped me become more accustomed to coding in javascript and DOM manipulation. In addition to these helpful practices, I was also able to think about the implemenation of various functions that the project wanted me to solve.
