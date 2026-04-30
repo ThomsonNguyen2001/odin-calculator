@@ -16,9 +16,10 @@
     flex-wrap: wrap;
 }
 
-.btn, .numBtn {
+.numBtn, .operatorBtn, .clearBtn, .equalBtn {
     flex-basis: 25%;
     height: 50px;
+    background-color: lightgray;
 }
 
 .result {
