@@ -1,9 +1,8 @@
-let num1;
-let num2;
-let operator;
-const numbers = "1234567890"
-const operators = "x-+/"
-
+let calculator = {
+    num1: "",
+    num2: "",
+    operator: "",
+}
 
 function add(num1, num2){
     return num1 + num2;
@@ -33,5 +32,24 @@ function operate(num1, num2, operator){
             return divide(num1, num2);
         default:
             console.log("Unknown operator detected.")
+    }
+}
+
+const numBtns = document.querySelectorAll(".numBtn");
+const operatorBtns = document.querySelectorAll(".operatorBtn");
+
+const result = document.querySelector(".result");
+numBtns.forEach((btn) => {
+    btn.addEventListener("click", () =>{
+        updateNum(btn.textContent);
+        result.textContent += btn.textContent;
+    })
+})
+
+function updateNum(num){
+    if(calculator.operator == "") {
+        calculator.num1 += num;
+    } else {
+        calculator.num2 += num;
     }
 }
