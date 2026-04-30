@@ -32,7 +32,7 @@ function operate(num1, num2, operator){
         case "x":
             return multiply(int1, int2);
         case "/":
-            return divide(int1, int2);
+            return divide(int1, int2).toFixed(5);
         default:
             console.log("Unknown operator detected.")
     }
